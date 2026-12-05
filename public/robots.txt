@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.lacarcenterprime.com.br/sitemap.xml

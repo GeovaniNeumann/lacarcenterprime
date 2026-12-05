@@ -1,34 +1,33 @@
 import { useState } from 'react';
-import Header from './components/Header';
-import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
+import Footer from './components/Footer';
+import Header from './components/Header';
+import SEO from './components/SEO';
+import About from './sections/About';
+import Contact from './sections/Contact';
+import Gallery from './sections/Gallery';
 import Hero from './sections/Hero';
 import Services from './sections/Services';
-import About from './sections/About';
-import Gallery from './sections/Gallery';
 import Testimonials from './sections/Testimonials';
-import Contact from './sections/Contact';
 
 export default function App() {
-  const [servicoSelecionado, setServicoSelecionado] = useState('');
-
-  const handleSelectService = (title: string) => {
-    setServicoSelecionado(title);
-  };
+  // Serviço escolhido nos cards e refletido no formulário
+  const [servico, setServico] = useState('');
 
   return (
-    <div className="relative w-full overflow-x-hidden">
+    <>
+      <SEO />
       <Header />
       <main>
         <Hero />
-        <Services onSelect={handleSelectService} />
+        <Services onSelect={setServico} />
         <About />
         <Gallery />
         <Testimonials />
-        <Contact servico={servicoSelecionado} onServicoChange={setServicoSelecionado} />
+        <Contact servico={servico} onServicoChange={setServico} />
       </main>
       <Footer />
       <FloatingWhatsApp />
-    </div>
+    </>
   );
 }

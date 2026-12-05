@@ -3,28 +3,46 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LA Car Center Prime | Oficina Mecânica em Curitiba - Boqueirão</title>
-    <meta name="description" content="Oficina mecânica premium em Curitiba: balanceamento, alinhamento, suspensão, freio, injeção e eletrônica. Agende pelo WhatsApp." />
+
+    <!-- SEO: versão estática, lida por robôs que não executam JavaScript -->
+    <title>LA Car Center Prime | Oficina Mecânica no Boqueirão, Curitiba</title>
+    <meta name="description" content="Oficina mecânica no Boqueirão, Curitiba: balanceamento, alinhamento, suspensão, freio, injeção e eletrônica. Agende pelo WhatsApp." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://www.lacarcenterprime.com.br/" />
     <meta name="theme-color" content="#0A0A0A" />
-    
+
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:title" content="LA Car Center Prime | Oficina Mecânica em Curitiba" />
-    <meta property="og:description" content="Cuidando do seu carro com precisão e confiança." />
-    <meta property="og:image" content="/lahero.webp" />
-    
+    <meta property="og:site_name" content="LA Car Center Prime" />
+    <meta property="og:title" content="LA Car Center Prime | Oficina Mecânica no Boqueirão, Curitiba" />
+    <meta property="og:description" content="Oficina mecânica no Boqueirão, Curitiba: balanceamento, alinhamento, suspensão, freio, injeção e eletrônica. Agende pelo WhatsApp." />
+    <meta property="og:url" content="https://www.lacarcenterprime.com.br/" />
+    <meta property="og:image" content="https://www.lacarcenterprime.com.br/lahero.webp" />
+    <meta property="og:image:alt" content="Oficina LA Car Center Prime em Curitiba" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LA Car Center Prime | Oficina Mecânica no Boqueirão, Curitiba" />
+    <meta name="twitter:description" content="Oficina mecânica no Boqueirão, Curitiba: balanceamento, alinhamento, suspensão, freio, injeção e eletrônica. Agende pelo WhatsApp." />
+    <meta name="twitter:image" content="https://www.lacarcenterprime.com.br/lahero.webp" />
+
     <link rel="icon" type="image/webp" href="/lalogo.webp" />
     <link rel="preload" as="image" href="/lahero.webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    <script type="application/ld+json">
+    <script id="ld-business" type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "AutoRepair",
+        "@id": "https://www.lacarcenterprime.com.br/#oficina",
         "name": "LA Car Center Prime",
-        "telephone": "+55 41 3501-3045",
+        "description": "Oficina mecânica no Boqueirão, Curitiba: balanceamento, alinhamento, suspensão, freio, injeção e eletrônica. Agende pelo WhatsApp.",
+        "url": "https://www.lacarcenterprime.com.br/",
+        "image": "https://www.lacarcenterprime.com.br/lahero.webp",
+        "logo": "https://www.lacarcenterprime.com.br/lalogo.webp",
+        "telephone": "+55-41-3501-3045",
+        "email": "Lacarcenterprime@gmail.com",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "R. Ten. Tito Teixeira de Castro, 750 - Boqueirão",
@@ -33,7 +51,76 @@
           "postalCode": "81650-270",
           "addressCountry": "BR"
         },
-        "openingHours": "Mo-Fr 08:00-18:00"
+        "areaServed": {
+          "@type": "City",
+          "name": "Curitiba"
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços automotivos",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Balanceamento",
+                "description": "Correção da distribuição de peso no conjunto de roda e pneu."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Alinhamento",
+                "description": "Ajuste dos ângulos das rodas conforme a especificação do veículo."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Suspensão",
+                "description": "Verificação de amortecedores, molas, buchas e pivôs."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Freio",
+                "description": "Inspeção e troca de pastilhas, discos e fluido."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Injeção",
+                "description": "Diagnóstico do sistema de injeção e do funcionamento do motor."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Eletrônica",
+                "description": "Análise de bateria, carga, sensores e módulos."
+              }
+            }
+          ]
+        }
       }
     </script>
   </head>

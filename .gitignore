@@ -1,3 +1,71 @@
 node_modules
 dist
 *.local
+# Dependências
+node_modules/
+.pnp/
+.pnp.js
+
+# Build e saída de produção
+dist/
+dist-ssr/
+build/
+out/
+
+# Cache do Vite, TypeScript e ferramentas
+.vite/
+.cache/
+.temp/
+*.tsbuildinfo
+vite.config.*.timestamp-*
+.eslintcache
+.stylelintcache
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testes e cobertura
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# Hospedagem
+.vercel/
+.netlify/
+
+# Editores e IDEs
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistema operacional
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Arquivos temporários e compactados
+*.tmp
+*.bak
+*.zip
