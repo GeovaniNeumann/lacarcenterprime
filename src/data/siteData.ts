@@ -17,7 +17,7 @@ export const company = {
   address: 'R. Ten. Tito Teixeira de Castro, 750 - Boqueirão, Curitiba - PR, 81650-270',
   email: 'Lacarcenterprime@gmail.com',
   hours: 'Segunda a Sexta, 08:00 às 18:00',
-  copyright: '© 2025 LA Car Center Prime. Todos os direitos reservados.',
+  copyright: '© 2026 LA Car Center Prime. Todos os direitos reservados.',
   facebook: 'https://www.facebook.com/',
   instagram: 'https://www.instagram.com/',
 } as const;
