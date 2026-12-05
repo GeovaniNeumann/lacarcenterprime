@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { 
+    scroll-behavior: smooth; 
+    overflow-x: hidden;
+  }
+  body { 
+    @apply bg-prime-dark text-white antialiased font-sans selection:bg-prime-gold selection:text-black overflow-x-hidden; 
+  }
+  
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #0A0A0A; }
+  ::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: #B8962E; }
+}
+
+@layer components {
+  /* Container centralizado para corrigir largura da página */
+  .container-prime {
+    @apply mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .glass-panel {
+    @apply bg-white/[0.02] backdrop-blur-md border border-white/[0.05];
+  }
+  
+  .text-gold-gradient {
+    @apply text-transparent bg-clip-text bg-gold-metal;
+  }
+
+  .btn-gold {
+    @apply relative overflow-hidden rounded-md bg-prime-gold px-6 py-3.5 font-semibold text-black transition-all duration-300 hover:scale-[1.02] flex items-center justify-center gap-2;
+  }
+  
+  .btn-gold:hover {
+    box-shadow: 0 0 20px -5px rgba(212, 175, 55, 0.4);
+  }
+  
+  .btn-outline {
+    @apply relative flex items-center justify-center gap-2 rounded-md border border-white/20 bg-white/5 px-6 py-3.5 font-medium backdrop-blur-sm transition-all duration-300 hover:border-prime-gold hover:bg-white/10 hover:text-prime-gold hover:scale-[1.02];
+  }
+
+  .facade-line {
+    @apply h-[2px] w-full bg-gradient-to-r from-transparent via-prime-gold to-transparent opacity-50;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-white/10 bg-black/50 p-4 text-white placeholder-neutral-500 outline-none transition-all focus:border-prime-gold focus:ring-1 focus:ring-prime-gold;
+  }
+}
