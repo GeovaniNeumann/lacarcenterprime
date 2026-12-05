@@ -1,4 +1,4 @@
-import { company, mapsUrl, navLinks } from '../data/siteData';
+import { company, developer, mapsUrl, navLinks } from '../data/siteData';
 import Logo from './Logo';
 import SocialLinks from './SocialLinks';
 
@@ -23,7 +23,17 @@ export default function Footer() {
           <p>{company.hours}</p>
         </address>
       </div>
-      <p className="container-prime border-t border-prime-line pt-6 text-xs text-prime-muted">{company.copyright}</p>
+      <div className="container-prime">
+        <div className="flex flex-col gap-3 border-t border-prime-line pt-6 text-xs text-prime-muted sm:flex-row sm:items-center sm:justify-between">
+          <p>{company.copyright}</p>
+          <p>
+            Desenvolvido por{' '}
+            <a href={developer.url} target="_blank" rel="noopener" className="font-semibold text-prime-gold underline decoration-prime-gold/30 underline-offset-4 hover:decoration-prime-gold">
+              {developer.name}
+            </a>
+          </p>
+        </div>
+      </div>
     </footer>
   );
 }

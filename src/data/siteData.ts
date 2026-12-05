@@ -64,3 +64,9 @@ export const galleryImages: GalleryImage[] = Array.from({ length: TOTAL_FOTOS },
   src: `/${n}.webp`,
   alt: `Foto ${n} da galeria da oficina LA Car Center Prime`,
 }));
+
+/** Crédito de desenvolvimento exibido no rodapé */
+export const developer = {
+  name: 'Neumann Web Solutions',
+  url: 'https://www.neumannwebsolutions.com.br/',
+} as const;
