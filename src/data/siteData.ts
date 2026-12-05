@@ -18,8 +18,8 @@ export const company = {
   email: 'Lacarcenterprime@gmail.com',
   hours: 'Segunda a Sexta, 08:00 às 18:00',
   copyright: '© 2026 LA Car Center Prime. Todos os direitos reservados.',
-  facebook: 'https://www.facebook.com/',
-  instagram: 'https://www.instagram.com/',
+  facebook: 'https://www.facebook.com/L.Acarcenterprime',
+  instagram: 'https://www.instagram.com/lacarcenter_prime/',
 } as const;
 
 export const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(company.address)}`;
